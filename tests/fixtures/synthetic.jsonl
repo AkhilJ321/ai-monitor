@@ -1,0 +1,3 @@
+{"type":"user","sessionId":"synthetic-session","uuid":"synthetic-1","message":{"role":"user","content":"Create a greeting in a toy repository."}}
+{"type":"assistant","sessionId":"synthetic-session","uuid":"synthetic-2","message":{"id":"msg-synthetic","role":"assistant","content":[{"type":"text","text":"Hello from a synthetic fixture."}]}}
+{"type":"synthetic-future-event","data":{"unknown_fields_are_accepted":true}}

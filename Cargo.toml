@@ -1,0 +1,13 @@
+[package]
+name = "ai-monitor"
+version = "0.1.0"
+edition = "2024"
+publish = false
+description = "Local, bounded JSONL ingestion for AI coding session evidence"
+
+[dependencies]
+rusqlite = { version = "0.43", features = ["bundled"] }
+serde_json = { version = "1.0", features = ["raw_value"] }
+
+[lints.rust]
+unsafe_code = "forbid"

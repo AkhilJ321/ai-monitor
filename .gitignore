@@ -1,0 +1,13 @@
+/target/
+/graphify-out/
+/.agents/
+/.codex/
+/.aws/
+/local-data/
+*.jsonl
+!/tests/fixtures/*.jsonl
+*.db
+*.db-shm
+*.db-wal
+.env
+.env.*
